@@ -1,7 +1,7 @@
 .\" Copyright (c) 2020 Clément Dommerc <clement.dommerc@gmail.com>
 .\" MIT License
 .\"
-.TH "QLSTATUS" "1" "2021\-04\-18" "qlstatus VERSION" "ql-status Manual"
+.TH "QLSTATUS" "1" "DATE" "qlstatus VERSION" "ql-status Manual"
 .SH NAME
 \fBqlstatus\fP \- a light and modular status bar
 .SH SYNOPSIS
@@ -403,6 +403,7 @@ tab(;);
 l l.
 %L;label
 %V;volume level in percent
+%N;description of the sink (e.g. Built-in Audio)
 .TE
 .in -4n
 .sp
@@ -419,10 +420,11 @@ Specify the label when audio is muted.
 Default: mut
 .TP 4
 .B volume_sink_name
-Specify sink name. See \fBpactl(1)\fP for how to get information about
-sinks.
+Specify sink name. The special name @DEFAULT_SINK@ refers to the current
+default sink, which is followed when it changes. See \fBpactl(1)\fP for how
+to get information about sinks.
 .sp
-Default: alsa_output.pci-0000_00_1f.3.analog-stereo
+Default: @DEFAULT_SINK@
 .SS wireless SSID and signal
 .TP 4
 .B wireless_format

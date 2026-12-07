@@ -1,7 +1,8 @@
 cmake_minimum_required(VERSION 3.15)
 project(qlstatus C)
 
-set(RELEASE "v1.1.9")
+set(RELEASE "v1.2.0")
+set(RELEASE_DATE "2026-12-07")
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_FLAGS "-W -Wall -Wextra -Werror -O2")
